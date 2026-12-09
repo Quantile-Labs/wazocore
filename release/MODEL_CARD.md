@@ -12,7 +12,6 @@ tags:
   - yoruba
   - hausa
   - igbo
-  - nigerian-languages
   - african-languages
   - low-resource-languages
   - vocabulary-expansion
@@ -26,8 +25,8 @@ tags:
 
 # WazoCore
 
-WazoCore is an 8B language model for Yoruba, Hausa and Igbo, adapted from
-N-ATLaS with 15,000 additional tokens for the three languages. It encodes
+WazoCore is an 8B language model for Yoruba, Hausa and Igbo, with 15,000
+additional tokens for the three languages. It encodes
 them in roughly a third fewer tokens than its base model, making generation
 1.6 to 1.7 times faster on commodity hardware, and is a drop-in replacement
 in Transformers, llama.cpp, LM Studio and OpenAI-compatible stacks.
@@ -49,18 +48,18 @@ reasoning lost in vocabulary adaptation.
 | | |
 |---|---|
 | Developer | [Quantile Labs](https://quantilelabs.com/) |
-| Base model | NCAIR1/N-ATLaS (Llama-3 architecture, 8B parameters) |
+| Architecture | Llama 3, 8B parameters |
 | Licensed name | WazoCore Powered by Awarri. |
 | Vocabulary | 143,256 tokens: the base model's 128,256, unchanged in id and embedding, plus 15,000 for Yoruba, Hausa and Igbo |
 | Release files | `model.safetensors` (BF16, 16.3 GB) with tokenizer and configuration; `WazoCore-8B.Q4_K_M.gguf` (5.0 GB) |
 | Languages | Yoruba, Hausa, Igbo, English |
-| Licence | N-ATLaS Open-Source Research and Innovation License ([details](#licence)) |
+| Licence | See [Licence](#licence) |
 | Code and evaluation | [github.com/Quantile-Labs/wazocore](https://github.com/Quantile-Labs/wazocore) |
 
 **Motivation.** The base model inherits the Llama-3 tokenizer, which was
 trained predominantly on English. A Yoruba word requires about 2.9 tokens,
 against 1.3 for an English word, which raises latency, serving cost and
-context consumption for every Nigerian-language request. WazoCore adds
+context consumption for every request in these languages. WazoCore adds
 word and subword tokens for the three languages while leaving English
 tokenisation effectively unchanged.
 
@@ -162,4 +161,4 @@ Digital Economy, powered by Awarri Technologies. Principal terms:
 - surveillance, discriminatory profiling, disinformation, military use and
   unauthorised personal-data scraping are prohibited.
 
-Consult the full terms on the N-ATLaS model page before use.
+Consult the full terms on the [base model page](https://huggingface.co/NCAIR1/N-ATLaS) before use.

@@ -1,10 +1,10 @@
-<p align="center"><a href="https://quantilelabs.com/wazocore/"><img src="assets/wazocore-header.gif" alt="WazoCore: Nigeria's N-ATLaS, made faster and lighter for Yoruba, Hausa and Igbo. The same Yoruba sentence takes 60 tokens in N-ATLaS and 36 in WazoCore." width="100%"></a></p>
+<p align="center"><a href="https://quantilelabs.com/wazocore/"><img src="assets/wazocore-header.gif" alt="WazoCore: smarter, faster and lighter for Yoruba, Hausa and Igbo. The same Yoruba sentence takes 60 tokens in the base model and 36 in WazoCore." width="100%"></a></p>
 
 ![The same passage streamed by the base model and by WazoCore in Yoruba, Hausa and Igbo](assets/demo.gif)
 
 <sub>The same FLORES-200 passage in Yoruba, Hausa and Igbo. Replay of real tokenisations, streamed at the decode speed measured in llama.cpp on an Apple M4 CPU (8 tokens per second), shown at 2× speed. Text colour alternates at each token boundary.</sub>
 
-WazoCore is an 8B language model for Yoruba, Hausa and Igbo, adapted from N-ATLaS, Nigeria's open language model. It extends the base vocabulary with 15,000 tokens for the three languages, reducing token counts by roughly a third and accelerating generation 1.6 to 1.7 times on commodity hardware. It ships as full-precision Transformers weights and a GGUF compatible with llama.cpp, LM Studio and any OpenAI-compatible stack.
+WazoCore is an 8B language model for Yoruba, Hausa and Igbo. It extends the base model's vocabulary with 15,000 tokens for the three languages, reducing token counts by roughly a third and accelerating generation 1.6 to 1.7 times on commodity hardware. It ships as full-precision Transformers weights and a GGUF compatible with llama.cpp, LM Studio and any OpenAI-compatible stack.
 
 **Latest release: v13.** Mathematical reasoning matches the base model, and translation quality is maintained or improved in all three languages. [Release notes](https://github.com/Quantile-Labs/wazocore/releases/tag/v13) · [Model](https://huggingface.co/quantile-labs/WazoCore-8B)
 
@@ -65,7 +65,7 @@ Intended use, results, limitations and licence terms: [release/MODEL_CARD.md](re
 ## Roadmap
 
 - **Reasoning**: further gains in natural-language inference.
-- **More languages**: Nigerian Pidgin and Fulfulde next, then other African languages that pay the same token tax.
+- **More languages**: Pidgin and Fulfulde next, then other African languages that pay the same token tax.
 - **Distribution**: Ollama and the LM Studio catalogue, and a technical report.
 
 ## Citation
