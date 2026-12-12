@@ -1,4 +1,4 @@
-<p align="center"><a href="https://quantilelabs.com/wazocore/"><img src="assets/wazocore-header.gif" alt="WazoCore: smarter, faster and lighter for Yoruba, Hausa and Igbo. The same Yoruba sentence takes 60 tokens in the base model and 36 in WazoCore." width="100%"></a></p>
+<p align="center"><a href="https://quantilelabs.com/wazocore/"><img src="assets/wazocore-header.gif" alt="WazoCore: smarter and faster in Yoruba, Hausa and Igbo, and small enough to run offline. The same Yoruba sentence takes 60 tokens in the base model and 36 in WazoCore." width="100%"></a></p>
 
 ![The same passage streamed by the base model and by WazoCore in Yoruba, Hausa and Igbo](assets/demo.gif)
 
@@ -8,7 +8,7 @@ WazoCore is an 8B language model for Yoruba, Hausa and Igbo. It extends the base
 
 **Latest release: v13.** Mathematical reasoning matches the base model, and translation quality is maintained or improved in all three languages. [Release notes](https://github.com/Quantile-Labs/wazocore/releases/tag/v13) · [Model](https://huggingface.co/quantile-labs/WazoCore-8B)
 
-**Developed by** [Quantile Labs](https://quantilelabs.com/): Africa's open AI models, made smarter, faster and lighter.
+**Developed by** [Quantile Labs](https://quantilelabs.com/): Africa's open AI models, made smarter, faster and small enough to run offline.
 
 - **Faster generation**: the same response takes 58 to 62% of the time, because each token carries more of a word. Per-token decoding throughput is unchanged; the gain comes entirely from shorter sequences.
 - **Lower serving cost**: a response requires a third fewer tokens. A 5,000-word health leaflet in Yoruba falls from about 14,350 tokens to 9,550.
